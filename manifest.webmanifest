@@ -1,0 +1,17 @@
+{
+  "name": "页间 · 原创小说馆",
+  "short_name": "页间",
+  "description": "一个安静、轻量、专注阅读的原创小说书库。",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f3eee3",
+  "theme_color": "#a44834",
+  "icons": [
+    {
+      "src": "/favicon.png",
+      "sizes": "200x200",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
